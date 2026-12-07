@@ -26,6 +26,18 @@ return {
     { "<C-\\>", function() Snacks.terminal() end, mode = { "n", "t" }, desc = "Toggle terminal" },
     { "<leader>e", function() Snacks.explorer() end, desc = "Explorer" },
     { "<leader>:", function() Snacks.picker.commands() end, desc = "Command palette" },
+    {
+      "<leader>?",
+      function()
+        Snacks.win({
+          file = vim.fn.stdpath("config") .. "/CHEATSHEET.md",
+          width = 0.85, height = 0.9, border = "rounded", title = " Cheatsheet ",
+          bo = { modifiable = false },
+          wo = { wrap = false, conceallevel = 0, spell = false },
+        })
+      end,
+      desc = "Cheatsheet",
+    },
     -- Find
     { "<leader><space>", function() Snacks.picker.smart() end, desc = "Smart find" },
     { "<leader>ff", function() Snacks.picker.files() end, desc = "Files" },

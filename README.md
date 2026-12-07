@@ -28,6 +28,8 @@ git add -A && git commit -m "..." && git push   # kirim perubahan
 
 ## Shortcut utama (`Space` = leader, tekan Space lalu tunggu untuk daftar lengkap)
 
+Cheatsheet lengkap: [CHEATSHEET.md](CHEATSHEET.md), atau tekan `Space ?` di Neovim.
+
 | Fungsi | Shortcut |
 |---|---|
 | Cari file / explorer / terminal | `Ctrl+P` / `Ctrl+B` / `Ctrl+\` |
